@@ -4,3 +4,4 @@ chroma_db/
 *.pdf
 __pycache__/
 .adk/
+.vscode/

@@ -2,3 +2,4 @@ google-genai
 chromadb
 pdfplumber
 python-dotenv
+mcp
