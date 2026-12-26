@@ -3,8 +3,12 @@
 Ask questions about Infosys and get answers with page citations, calculations and charts. It combines retrieval over the Infosys Integrated Annual Report 2025-26 with share price data.
 
 ## App Preview 
+<img width="1956" height="1289" alt="Get to know Infosys 2026" src="https://github.com/user-attachments/assets/542efdfc-3907-4ad0-aa0f-d16922ea963f" />
+<img width="1775" height="1307" alt="• 15 14 based on a share price of 21,083 50 an 24 December 2035 and consolidated baske EPS of 171 58 for FY2025-36 lo  3440)" src="https://github.com/user-attachments/assets/671750b3-3742-44f5-823e-4dd132275b70" />
+<img width="1778" height="1391" alt="a Should i Boy bedesys shares" src="https://github.com/user-attachments/assets/75c25941-eaaf-42c9-8e4c-edcbedbb38bd" />
+<img width="1765" height="1540" alt="13,003 30" src="https://github.com/user-attachments/assets/b5c97e8c-a13f-4443-a403-5bc528c5f0e9" />
+<img width="1805" height="1538" alt="TiNE Show revenve Dy business segment fe 172025 26 as a bar dat" src="https://github.com/user-attachments/assets/d6621aee-0e89-4e29-9c00-fd3d6c843bc9" />
 
-<!-- Drag your 5-6 images onto the line below in GitHub's editor -->
 
 ## Features
 
